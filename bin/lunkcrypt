@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 
-var generatePassword    =  require('../lib/generatePassword'),
+var generatePassword    =  require('../lib/generatePassword');
 var file                =  require('../lib/file');
 var helper              =  require('../lib/help');
 var recursive           =  require('../lib/recurse');
